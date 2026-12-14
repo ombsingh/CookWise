@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F5F1E8">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Find Recipes"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#315B45"
+        android:paddingBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tvRecipeMessage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Checking your ingredients..."
+        android:textSize="14sp"
+        android:textColor="#555555"
+        android:paddingBottom="12dp"/>
+
+    <ListView
+        android:id="@+id/listRecipes"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="#DDDDDD"
+        android:dividerHeight="1dp"
+        android:background="#FFFFFF"
+        android:padding="4dp"/>
+
+</LinearLayout>

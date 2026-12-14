@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="14dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:id="@+id/tvIngredientName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Potato"
+        android:textSize="17sp"
+        android:textStyle="bold"
+        android:textColor="#315B45"/>
+
+    <TextView
+        android:id="@+id/tvIngredientDetails"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Vegetables • 2.0 kg"
+        android:textSize="14sp"
+        android:textColor="#666666"
+        android:layout_marginTop="4dp"/>
+
+</LinearLayout>
